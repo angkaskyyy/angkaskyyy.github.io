@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Will Be Sky Project</title>
-  <meta name="description" content="Kumpulan aplikasi utilitas Android gratis, bebas iklan, dan mengutamakan privasi, dibuat oleh Atma Anantara.">
+  <meta name="description" content="Kumpulan aplikasi utilitas Android gratis, bebas iklan, dan mengutamakan privasi karya Atma Anantara.">
   <style>
     :root {
       --bg: #0f172a;
@@ -15,7 +15,9 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-soft: rgba(56, 189, 248, 0.12);
-      --success: #22c55e;
+      --notice-bg: rgba(245, 158, 11, 0.08);
+      --notice-border: rgba(245, 158, 11, 0.28);
+      --notice-text: #fde68a;
     }
 
     * {
@@ -45,7 +47,7 @@
     }
 
     header {
-      padding: 64px 0 40px;
+      padding: 56px 0 28px;
       text-align: center;
     }
 
@@ -60,11 +62,11 @@
       font-weight: 600;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     h1 {
-      font-size: clamp(2.1rem, 5vw, 3rem);
+      font-size: clamp(2rem, 5vw, 2.85rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       margin-bottom: 12px;
@@ -74,10 +76,36 @@
     }
 
     .subtitle {
-      max-width: 560px;
+      max-width: 580px;
       margin: 0 auto;
       color: var(--muted);
-      font-size: 1.05rem;
+      font-size: 1.02rem;
+    }
+
+    .notice {
+      margin: 12px auto 28px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--notice-bg);
+      border: 1px solid var(--notice-border);
+      color: var(--notice-text);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    .notice strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .notice code {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      color: #fef3c7;
     }
 
     main {
@@ -89,7 +117,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 20px;
-      margin-top: 24px;
     }
 
     .card {
@@ -255,6 +282,12 @@
       font-size: 0.82rem;
     }
 
+    footer .footer-note {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: #64748b;
+    }
+
     footer a {
       color: var(--muted);
       text-decoration: none;
@@ -268,16 +301,21 @@
 <body>
   <header>
     <div class="container">
-      <div class="badge">Local-First • Ad-Free</div>
-      <h1>Atma App</h1>
+      <div class="badge">Local-First &bull; Ad-Free</div>
+      <h1>Will Be Sky Project</h1>
       <p class="subtitle">
-        Kumpulan aplikasi utilitas Android sederhana yang dirancang ringan, bebas iklan, tanpa langganan, dan menjaga privasi data pengguna.
+        Kumpulan aplikasi utilitas Android pribadi karya Atma Anantara yang dirancang ringan, bebas iklan, tanpa langganan, dan menjaga privasi data pengguna.
       </p>
     </div>
   </header>
 
   <main>
     <div class="container">
+      <!-- Klarifikasi Entitas -->
+      <div class="notice">
+        <strong>Catatan Penting:</strong> Situs <strong>atmaapp.my.id</strong> (<em>Will Be Sky Project</em>) adalah proyek pribadi independen dan <strong>merupakan entitas yang berbeda serta tidak berafiliasi</strong> dengan <code>atma.co.id</code> maupun <code>app.atma.co.id</code>.
+      </div>
+
       <div class="grid">
         <!-- Medication Reminder -->
         <article class="card">
@@ -285,7 +323,7 @@
             <div class="card-icon">💊</div>
             <h2>Medication Reminder</h2>
             <p>
-              Pengingat jadwal minum obat lokal dengan alarm suara, pelacakan stok & riwayat konsumsi, serta dukungan tema gelap/terang dan dua bahasa.
+              Pengingat jadwal minum obat lokal dengan alarm suara, pelacakan stok &amp; riwayat konsumsi, serta dukungan tema gelap/terang dan dua bahasa.
             </p>
             <div class="tags">
               <span class="tag">Alarm Lokal</span>
@@ -295,7 +333,7 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">&#8681; Download APK</a>
             <a class="btn btn-secondary" href="/medication_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/medication_reminder/privacy.html">Privacy Policy</a>
           </div>
@@ -307,7 +345,7 @@
             <div class="card-icon">🕌</div>
             <h2>Prayer Reminder</h2>
             <p>
-              Pengingat waktu salat lokal yang praktis dengan pencatatan qadha & Ramadan, sinkronisasi kalender KHGT, tema gelap/terang, serta bahasa Indonesia & Inggris.
+              Pengingat waktu salat lokal yang praktis dengan pencatatan qadha &amp; Ramadan, sinkronisasi kalender KHGT, tema gelap/terang, serta bahasa Indonesia &amp; Inggris.
             </p>
             <div class="tags">
               <span class="tag">Alarm Salat</span>
@@ -317,7 +355,7 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">&#8681; Download APK</a>
             <a class="btn btn-secondary" href="/prayer_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/prayer_reminder/privacy.html">Privacy Policy</a>
           </div>
@@ -330,23 +368,26 @@
           <h3>Butuh bantuan atau ada masukan?</h3>
           <p>Hubungi tim support kami untuk laporan bug, pertanyaan fitur, atau bantuan terkait aplikasi.</p>
         </div>
-        <a class="support-email" href="mailto:support@atmaapp.my.id">✉ support@atmaapp.my.id</a>
+        <a class="support-email" href="mailto:support@atmaapp.my.id">&#9993; support@atmaapp.my.id</a>
       </section>
     </div>
   </main>
 
   <footer>
     <div class="container">
-      <p>© 2026 <strong>Will Be Sky Project</strong> by Atma Anantara. All rights reserved.</p>
+      <p>&copy; 2026 <strong>Will Be Sky Project</strong> by Atma Anantara. All rights reserved.</p>
       <div class="footer-links">
         <a href="mailto:support@atmaapp.my.id">support@atmaapp.my.id</a>
-        <span>•</span>
+        <span>&bull;</span>
         <a href="https://github.com/angkaskyyy" target="_blank" rel="noopener">GitHub</a>
-        <span>•</span>
+        <span>&bull;</span>
         <a href="/medication_reminder/privacy.html">Privacy: Medication</a>
-        <span>•</span>
+        <span>&bull;</span>
         <a href="/prayer_reminder/privacy.html">Privacy: Prayer</a>
       </div>
+      <p class="footer-note">
+        atmaapp.my.id tidak terkait dengan atma.co.id maupun app.atma.co.id.
+      </p>
     </div>
   </footer>
 </body>
