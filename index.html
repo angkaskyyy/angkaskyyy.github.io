@@ -137,15 +137,20 @@
     }
 
     .card-icon {
-      width: 48px;
-      height: 48px;
+      width: 56px;
+      height: 56px;
       border-radius: 14px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: 1.4rem;
+      overflow: hidden;
       margin-bottom: 18px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .card-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .card h2 {
@@ -301,7 +306,7 @@
 <body>
   <header>
     <div class="container">
-      <div class="badge">Local-First &bull; Ad-Free</div>
+      <div class="badge">Local-First • Ad-Free</div>
       <h1>Will Be Sky Project</h1>
       <p class="subtitle">
         Pengembang independen aplikasi utilitas Android yang dirancang ringan, bebas iklan, tanpa langganan, dan mengutamakan privasi data pengguna.
@@ -320,10 +325,12 @@
         <!-- Medication Reminder -->
         <article class="card">
           <div>
-            <div class="card-icon">💊</div>
+            <div class="card-icon">
+              <img src="medication-logo.jpg" alt="Logo Medication Reminder">
+            </div>
             <h2>Medication Reminder</h2>
             <p>
-              Pengingat jadwal minum obat lokal dengan alarm suara, pelacakan stok &amp; riwayat konsumsi, serta dukungan tema gelap/terang dan dua bahasa.
+              Pengingat jadwal minum obat lokal dengan alarm suara, pelacakan stok & riwayat konsumsi, serta dukungan tema gelap/terang dan dua bahasa.
             </p>
             <div class="tags">
               <span class="tag">Alarm Lokal</span>
@@ -333,7 +340,7 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">&#8681; Download APK</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
             <a class="btn btn-secondary" href="/medication_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/medication_reminder/privacy.html">Privacy Policy</a>
           </div>
@@ -342,10 +349,12 @@
         <!-- Prayer Reminder -->
         <article class="card">
           <div>
-            <div class="card-icon">🕌</div>
+            <div class="card-icon">
+              <img src="prayer-logo.jpg" alt="Logo Prayer Reminder">
+            </div>
             <h2>Prayer Reminder</h2>
             <p>
-              Pengingat waktu salat lokal yang praktis dengan pencatatan qadha &amp; Ramadan, sinkronisasi kalender KHGT, tema gelap/terang, serta bahasa Indonesia &amp; Inggris.
+              Pengingat waktu salat lokal yang praktis dengan pencatatan qadha & Ramadan, sinkronisasi kalender KHGT, tema gelap/terang, serta bahasa Indonesia & Inggris.
             </p>
             <div class="tags">
               <span class="tag">Alarm Salat</span>
@@ -355,7 +364,7 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">&#8681; Download APK</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
             <a class="btn btn-secondary" href="/prayer_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/prayer_reminder/privacy.html">Privacy Policy</a>
           </div>
@@ -368,21 +377,21 @@
           <h3>Butuh bantuan atau ada masukan?</h3>
           <p>Hubungi tim support kami untuk laporan bug, pertanyaan fitur, atau bantuan terkait aplikasi.</p>
         </div>
-        <a class="support-email" href="mailto:support@atmaapp.my.id">&#9993; support@atmaapp.my.id</a>
+        <a class="support-email" href="mailto:support@atmaapp.my.id">✉ support@atmaapp.my.id</a>
       </section>
     </div>
   </main>
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 <strong>Will Be Sky Project</strong>. All rights reserved.</p>
+      <p>© 2026 <strong>Will Be Sky Project</strong>. All rights reserved.</p>
       <div class="footer-links">
         <a href="mailto:support@atmaapp.my.id">support@atmaapp.my.id</a>
-        <span>&bull;</span>
+        <span>•</span>
         <a href="https://github.com/angkaskyyy" target="_blank" rel="noopener">GitHub</a>
-        <span>&bull;</span>
+        <span>•</span>
         <a href="/medication_reminder/privacy.html">Privacy: Medication</a>
-        <span>&bull;</span>
+        <span>•</span>
         <a href="/prayer_reminder/privacy.html">Privacy: Prayer</a>
       </div>
       <p class="footer-note">
