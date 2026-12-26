@@ -15,6 +15,7 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-soft: rgba(56, 189, 248, 0.12);
+      --success: #22c55e;
     }
 
     * {
@@ -81,7 +82,7 @@
 
     main {
       flex: 1;
-      padding-bottom: 64px;
+      padding-bottom: 56px;
     }
 
     .grid {
@@ -159,12 +160,13 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 6px;
       padding: 10px 16px;
       border-radius: 10px;
       font-size: 0.88rem;
       font-weight: 600;
       text-decoration: none;
-      transition: opacity 0.15s ease, background 0.15s ease;
+      transition: opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease;
     }
 
     .btn-primary {
@@ -184,6 +186,51 @@
 
     .btn-secondary:hover {
       background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    .support-box {
+      margin-top: 32px;
+      padding: 24px 28px;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .support-box h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .support-box p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .support-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.15s ease;
+    }
+
+    .support-email:hover {
+      background: rgba(56, 189, 248, 0.22);
     }
 
     footer {
@@ -200,10 +247,11 @@
     }
 
     footer .footer-links {
-      margin-top: 8px;
+      margin-top: 10px;
       display: flex;
+      flex-wrap: wrap;
       justify-content: center;
-      gap: 16px;
+      gap: 12px 16px;
       font-size: 0.82rem;
     }
 
@@ -247,7 +295,8 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="/medication_reminder/">Lihat Aplikasi</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
+            <a class="btn btn-secondary" href="/medication_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/medication_reminder/privacy.html">Privacy Policy</a>
           </div>
         </article>
@@ -268,11 +317,21 @@
             </div>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="/prayer_reminder/">Lihat Aplikasi</a>
+            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
+            <a class="btn btn-secondary" href="/prayer_reminder/">Detail</a>
             <a class="btn btn-secondary" href="/prayer_reminder/privacy.html">Privacy Policy</a>
           </div>
         </article>
       </div>
+
+      <!-- Support Box -->
+      <section class="support-box">
+        <div>
+          <h3>Butuh bantuan atau ada masukan?</h3>
+          <p>Hubungi tim support kami untuk laporan bug, pertanyaan fitur, atau bantuan terkait aplikasi.</p>
+        </div>
+        <a class="support-email" href="mailto:support@atmaapp.my.id">✉ support@atmaapp.my.id</a>
+      </section>
     </div>
   </main>
 
@@ -280,6 +339,8 @@
     <div class="container">
       <p>© 2026 <strong>Will Be Sky Project</strong> by Atma Anantara. All rights reserved.</p>
       <div class="footer-links">
+        <a href="mailto:support@atmaapp.my.id">support@atmaapp.my.id</a>
+        <span>•</span>
         <a href="https://github.com/angkaskyyy" target="_blank" rel="noopener">GitHub</a>
         <span>•</span>
         <a href="/medication_reminder/privacy.html">Privacy: Medication</a>
