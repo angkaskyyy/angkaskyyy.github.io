@@ -212,10 +212,25 @@
       justify-content: space-between;
     }
 
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .app-logo {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
     .card h3 {
       font-size: 1.05rem;
       font-weight: 600;
-      margin-bottom: 8px;
+      line-height: 1.3;
     }
 
     .card p {
@@ -302,7 +317,6 @@
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <!-- Ganti src dengan nama file logo kamu -->
         <img src="logo.png" alt="Logo Will Be Sky Project" />
         <div class="brand-text">
           <span>Will Be Sky Project</span>
@@ -344,7 +358,10 @@
       <div class="grid">
         <div class="card">
           <div>
-            <h3>Prayer Reminder by Atma</h3>
+            <div class="card-header">
+              <img src="prayer-logo.png" alt="Logo Prayer Reminder by Atma" class="app-logo" />
+              <h3>Prayer Reminder by Atma</h3>
+            </div>
             <p>
               Pengingat waktu salat lokal, pencatatan qadha dan Ramadan, sinkronisasi
               kalender KHGT, pilihan tema gelap/terang, serta dukungan Bahasa Indonesia
@@ -358,7 +375,10 @@
 
         <div class="card">
           <div>
-            <h3>Medication Reminder by Atma</h3>
+            <div class="card-header">
+              <img src="medication-logo.png" alt="Logo Medication Reminder by Atma" class="app-logo" />
+              <h3>Medication Reminder by Atma</h3>
+            </div>
             <p>
               Pengingat jadwal minum obat lokal, pelacakan stok dan riwayat konsumsi,
               pilihan tema gelap/terang, serta antarmuka yang ringkas dan mudah dipakai.
