@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Will Be Sky Project by Atma Anantara</title>
+  <!-- Favicon: Mengubah ikon globe di tab browser menjadi logo Will Be Sky Project -->
+  <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -98,6 +100,11 @@
     }
 
     nav a:hover {
+      color: var(--text);
+    }
+
+    .nav-home {
+      font-weight: 500;
       color: var(--text);
     }
 
@@ -317,7 +324,8 @@
       }
 
       nav {
-        gap: 16px;
+        flex-wrap: wrap;
+        gap: 14px;
       }
 
       main {
@@ -337,6 +345,7 @@
         </div>
       </a>
       <nav>
+        <a href="https://atmaanantara.my.id/" class="nav-home">← Atma Anantara</a>
         <a href="#projects">Proyek</a>
         <a href="#principles">Prinsip</a>
         <a href="privacy.html">Privasi</a>
@@ -473,6 +482,7 @@
     <div class="footer-container">
       <span>© 2026 Will Be Sky Project by Atma Anantara.</span>
       <div class="footer-links">
+        <a href="https://atmaanantara.my.id/">Atma Anantara</a>
         <a href="privacy.html">Kebijakan Privasi</a>
         <a href="mailto:support@atmaanantara.my.id">support@atmaanantara.my.id</a>
       </div>
