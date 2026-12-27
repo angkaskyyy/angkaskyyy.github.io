@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Will Be Sky Project</title>
-  <meta name="description" content="Pengembang independen aplikasi utilitas Android yang ringan, bebas iklan, tanpa langganan, dan mengutamakan privasi data pengguna.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will Be Sky Project by Atma Anantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
   <style>
     :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-hover: #263449;
-      --border: rgba(148, 163, 184, 0.16);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.12);
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #111827;
+      --text-muted: #4b5563;
+      --text-subtle: #6b7280;
+      --border: #e5e7eb;
+      --accent: #0f172a;
+      --accent-hover: #1e293b;
+      --max-w: 960px;
     }
 
     * {
@@ -24,358 +30,380 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background:
-        radial-gradient(circle at top right, rgba(56, 189, 248, 0.14), transparent 40%),
-        radial-gradient(circle at bottom left, rgba(99, 102, 241, 0.12), transparent 40%),
-        var(--bg);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
       color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .container {
-      width: 100%;
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    .top-nav {
-      padding-top: 24px;
-    }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--muted);
+    a {
+      color: inherit;
       text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
     }
 
-    .back-link:hover {
-      color: var(--accent);
-    }
-
+    /* Header */
     header {
-      padding: 36px 0 36px;
-      text-align: center;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
 
-    .badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      color: var(--accent);
-      font-size: 0.8rem;
+    .nav-container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       font-weight: 600;
-      letter-spacing: 0.04em;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .brand-text span {
+      display: block;
+      line-height: 1.2;
+    }
+
+    .brand-text .brand-sub {
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--text-subtle);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    /* Main Content */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 72px 24px 96px;
+    }
+
+    .hero {
+      max-width: 680px;
+      margin-bottom: 72px;
+    }
+
+    .hero-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-subtle);
       text-transform: uppercase;
+      letter-spacing: 0.08em;
       margin-bottom: 16px;
     }
 
-    h1 {
-      font-size: clamp(2rem, 5vw, 2.85rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
-      background: linear-gradient(135deg, #ffffff 30%, #94a3b8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .subtitle {
-      max-width: 580px;
-      margin: 0 auto;
-      color: var(--muted);
-      font-size: 1.02rem;
-    }
-
-    main {
-      flex: 1;
-      padding-bottom: 56px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      background: var(--surface-hover);
-      border-color: rgba(56, 189, 248, 0.35);
-    }
-
-    .card-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-      overflow: hidden;
-      margin-bottom: 18px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-    }
-
-    .card-icon img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .card h2 {
-      font-size: 1.25rem;
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
       font-weight: 700;
-      margin-bottom: 8px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
       color: var(--text);
     }
 
-    .card p {
-      color: var(--muted);
-      font-size: 0.94rem;
-      margin-bottom: 20px;
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
     }
 
-    .tags {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-
-    .tag {
-      font-size: 0.75rem;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px solid var(--border);
-      color: #cbd5e1;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 10px 16px;
-      border-radius: 10px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      padding: 10px 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
     .btn-primary {
-      background: var(--accent);
-      color: #082f49;
+      background-color: var(--accent);
+      color: #ffffff;
     }
 
     .btn-primary:hover {
-      opacity: 0.9;
+      background-color: var(--accent-hover);
     }
 
     .btn-secondary {
-      background: transparent;
-      color: #e2e8f0;
+      background-color: var(--surface);
+      color: var(--text);
       border: 1px solid var(--border);
     }
 
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.05);
-      border-color: rgba(148, 163, 184, 0.35);
+      border-color: #cbd5e1;
     }
 
-    .support-box {
-      margin-top: 32px;
-      padding: 24px 28px;
-      background: rgba(30, 41, 59, 0.65);
+    /* Section */
+    section {
+      padding-top: 48px;
+      border-top: 1px solid var(--border);
+      margin-bottom: 56px;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+    }
+
+    .section-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .card-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .card-link:hover {
+      color: var(--text-muted);
+    }
+
+    /* Principles List */
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .principle h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .principle p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+
+    .footer-container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 32px 24px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
+      font-size: 0.85rem;
+      color: var(--text-subtle);
     }
 
-    .support-box h3 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
-
-    .support-box p {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .support-email {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      transition: background 0.15s ease;
-    }
-
-    .support-email:hover {
-      background: rgba(56, 189, 248, 0.22);
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    footer strong {
-      color: #e2e8f0;
-      font-weight: 600;
-    }
-
-    footer .footer-links {
-      margin-top: 10px;
+    .footer-links {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px 16px;
-      font-size: 0.82rem;
+      gap: 20px;
     }
 
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
+    .footer-links a:hover {
+      color: var(--text);
     }
 
-    footer a:hover {
-      color: var(--accent);
+    @media (max-width: 640px) {
+      .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        gap: 16px;
+      }
+
+      main {
+        padding: 48px 20px 64px;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="container top-nav">
-    <a class="back-link" href="/">← atmaanantara.my.id</a>
-  </div>
-
   <header>
-    <div class="container">
-      <div class="badge">Local-First • Ad-Free</div>
-      <h1>Will Be Sky Project</h1>
-      <p class="subtitle">
-        Pengembang independen aplikasi utilitas Android yang dirancang ringan, bebas iklan, tanpa langganan, dan mengutamakan privasi data pengguna.
-      </p>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <!-- Ganti src dengan nama file logo kamu -->
+        <img src="logo.png" alt="Logo Will Be Sky Project" />
+        <div class="brand-text">
+          <span>Will Be Sky Project</span>
+          <span class="brand-sub">by Atma Anantara</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#projects">Proyek</a>
+        <a href="#principles">Prinsip</a>
+        <a href="privacy.html">Privasi</a>
+        <a href="mailto:support@atmaanantara.my.id">Kontak</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <div class="container">
-      <div class="grid">
-        <!-- Medication Reminder -->
-        <article class="card">
-          <div>
-            <div class="card-icon">
-              <img src="/medication-logo.png" alt="Logo Medication Reminder">
-            </div>
-            <h2>Medication Reminder</h2>
-            <p>
-              Pengingat jadwal minum obat lokal dengan alarm suara, pelacakan stok & riwayat konsumsi, serta dukungan tema gelap/terang dan dua bahasa.
-            </p>
-            <div class="tags">
-              <span class="tag">Alarm Lokal</span>
-              <span class="tag">Stok Obat</span>
-              <span class="tag">ID / EN</span>
-              <span class="tag">Gratis</span>
-            </div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/medication_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
-            <a class="btn btn-secondary" href="/medication_reminder/">Detail</a>
-            <a class="btn btn-secondary" href="/medication_reminder/privacy.html">Privacy Policy</a>
-          </div>
-        </article>
-
-        <!-- Prayer Reminder -->
-        <article class="card">
-          <div>
-            <div class="card-icon">
-              <img src="/prayer-logo.png" alt="Logo Prayer Reminder">
-            </div>
-            <h2>Prayer Reminder</h2>
-            <p>
-              Pengingat waktu salat lokal yang praktis dengan pencatatan qadha & Ramadan, sinkronisasi kalender KHGT, tema gelap/terang, serta bahasa Indonesia & Inggris.
-            </p>
-            <div class="tags">
-              <span class="tag">Alarm Salat</span>
-              <span class="tag">Qadha Log</span>
-              <span class="tag">KHGT</span>
-              <span class="tag">Tanpa Iklan</span>
-            </div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/angkaskyyy/prayer_reminder/releases" target="_blank" rel="noopener">⇩ Download APK</a>
-            <a class="btn btn-secondary" href="/prayer_reminder/">Detail</a>
-            <a class="btn btn-secondary" href="/prayer_reminder/privacy.html">Privacy Policy</a>
-          </div>
-        </article>
+    <div class="hero">
+      <span class="hero-label">Independent Software Project</span>
+      <h1>Aplikasi utilitas sederhana untuk rutinitas harian, tanpa iklan dan tanpa langganan.</h1>
+      <p>
+        Will Be Sky Project adalah ruang pengembangan perangkat lunak independen milik
+        Atma Anantara. Fokusnya membangun alat bantu yang ringan, transparan, dan
+        menghormati privasi data pengguna.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+        <a href="mailto:support@atmaanantara.my.id" class="btn btn-secondary">
+          support@atmaanantara.my.id
+        </a>
       </div>
-
-      <!-- Support Box -->
-      <section class="support-box">
-        <div>
-          <h3>Butuh bantuan atau ada masukan?</h3>
-          <p>Hubungi tim support kami untuk laporan bug, pertanyaan fitur, atau bantuan terkait aplikasi.</p>
-        </div>
-        <a class="support-email" href="mailto:support@atmaanantara.my.id">✉ support@atmaanantara.my.id</a>
-      </section>
     </div>
+
+    <section id="projects">
+      <h2 class="section-title">Daftar Aplikasi</h2>
+      <p class="section-desc">
+        Setiap aplikasi dikembangkan secara terbuka dengan dukungan cadangan opsional
+        langsung ke Google Drive milik pengguna sendiri.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>Prayer Reminder by Atma</h3>
+            <p>
+              Pengingat waktu salat lokal, pencatatan qadha dan Ramadan, sinkronisasi
+              kalender KHGT, pilihan tema gelap/terang, serta dukungan Bahasa Indonesia
+              dan Inggris.
+            </p>
+          </div>
+          <a href="https://atmaanantara.my.id/prayer_reminder/" class="card-link">
+            Kunjungi halaman aplikasi →
+          </a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Medication Reminder by Atma</h3>
+            <p>
+              Pengingat jadwal minum obat lokal, pelacakan stok dan riwayat konsumsi,
+              pilihan tema gelap/terang, serta antarmuka yang ringkas dan mudah dipakai.
+            </p>
+          </div>
+          <a href="https://atmaanantara.my.id/medication_reminder/" class="card-link">
+            Kunjungi halaman aplikasi →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles">
+      <h2 class="section-title">Prinsip Pengembangan</h2>
+      <div class="principles">
+        <div class="principle">
+          <h4>Tanpa Iklan & Langganan</h4>
+          <p>Semua fitur utama dapat digunakan langsung tanpa paywall atau gangguan iklan.</p>
+        </div>
+        <div class="principle">
+          <h4>Data Tetap di Tangan Anda</h4>
+          <p>
+            Penyimpanan utama berjalan secara lokal di perangkat. Pencadangan hanya dikirim
+            ke Google Drive pribadi Anda jika diaktifkan.
+          </p>
+        </div>
+        <div class="principle">
+          <h4>Dukungan Langsung</h4>
+          <p>
+            Punya pertanyaan, laporan kendala, atau saran fitur? Kirim email ke
+            <a href="mailto:support@atmaanantara.my.id" style="text-decoration: underline;">
+              support@atmaanantara.my.id
+            </a>.
+          </p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <div class="container">
-      <p>© 2026 <strong>Will Be Sky Project</strong>. All rights reserved.</p>
+    <div class="footer-container">
+      <span>© 2026 Will Be Sky Project by Atma Anantara.</span>
       <div class="footer-links">
+        <a href="privacy.html">Kebijakan Privasi</a>
         <a href="mailto:support@atmaanantara.my.id">support@atmaanantara.my.id</a>
-        <span>•</span>
-        <a href="https://github.com/angkaskyyy" target="_blank" rel="noopener">GitHub</a>
-        <span>•</span>
-        <a href="/medication_reminder/privacy.html">Privacy: Medication</a>
-        <span>•</span>
-        <a href="/prayer_reminder/privacy.html">Privacy: Prayer</a>
       </div>
     </div>
   </footer>
