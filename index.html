@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Will Be Sky Project by Atma Anantara</title>
+  <title>Atma Anantara</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -54,7 +54,7 @@
     .nav-container {
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 16px 24px;
+      padding: 18px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -62,31 +62,10 @@
     }
 
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      letter-spacing: -0.01em;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
       color: var(--text);
-    }
-
-    .brand img {
-      width: 34px;
-      height: 34px;
-      object-fit: contain;
-      border-radius: 6px;
-    }
-
-    .brand-text span {
-      display: block;
-      line-height: 1.2;
-    }
-
-    .brand-text .brand-sub {
-      font-size: 0.78rem;
-      font-weight: 400;
-      color: var(--text-subtle);
     }
 
     nav {
@@ -124,16 +103,16 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
       font-weight: 700;
-      line-height: 1.15;
+      line-height: 1.2;
       letter-spacing: -0.03em;
       margin-bottom: 20px;
       color: var(--text);
     }
 
     .hero p {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: var(--text-muted);
       margin-bottom: 32px;
     }
@@ -236,24 +215,6 @@
       color: var(--text-muted);
     }
 
-    /* Principles List */
-    .principles {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 24px;
-    }
-
-    .principle h4 {
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .principle p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
@@ -301,18 +262,10 @@
 <body>
   <header>
     <div class="nav-container">
-      <a href="index.html" class="brand">
-        <!-- Ganti src dengan nama file logo kamu -->
-        <img src="logo.png" alt="Logo Will Be Sky Project" />
-        <div class="brand-text">
-          <span>Will Be Sky Project</span>
-          <span class="brand-sub">by Atma Anantara</span>
-        </div>
-      </a>
+      <a href="index.html" class="brand">Atma Anantara</a>
       <nav>
-        <a href="#projects">Proyek</a>
-        <a href="#principles">Prinsip</a>
-        <a href="privacy.html">Privasi</a>
+        <a href="#links">Tautan</a>
+        <a href="https://atmaanantara.my.id/willbesky/">Will Be Sky</a>
         <a href="mailto:support@atmaanantara.my.id">Kontak</a>
       </nav>
     </div>
@@ -320,39 +273,49 @@
 
   <main>
     <div class="hero">
-      <span class="hero-label">Independent Software Project</span>
-      <h1>Aplikasi utilitas sederhana untuk rutinitas harian, tanpa iklan dan tanpa langganan.</h1>
+      <span class="hero-label">Personal Space</span>
+      <h1>Yeyy akhirnya bisa punya website sendiri walaupun gatau buat apaan.</h1>
       <p>
-        Will Be Sky Project adalah ruang pengembangan perangkat lunak independen milik
-        Atma Anantara. Fokusnya membangun alat bantu yang ringan, transparan, dan
-        menghormati privasi data pengguna.
+        Untuk sementara, halaman ini dipakai buat naro tautan ke beberapa proyek iseng dan
+        hal-hal lain yang lagi dikerjakan. Nanti kalau kepikiran ide baru, pasti diisi lagi.
       </p>
       <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+        <a href="#links" class="btn btn-primary">Lihat yang Ada</a>
         <a href="mailto:support@atmaanantara.my.id" class="btn btn-secondary">
           support@atmaanantara.my.id
         </a>
       </div>
     </div>
 
-    <section id="projects">
-      <h2 class="section-title">Daftar Aplikasi</h2>
+    <section id="links">
+      <h2 class="section-title">Beberapa Hal di Sini</h2>
       <p class="section-desc">
-        Setiap aplikasi dikembangkan secara terbuka dengan dukungan cadangan opsional
-        langsung ke Google Drive milik pengguna sendiri.
+        Tautan singkat ke proyek dan halaman lain yang numpang di domain ini.
       </p>
       <div class="grid">
+        <div class="card">
+          <div>
+            <h3>Will Be Sky Project</h3>
+            <p>
+              Halaman khusus proyek perangkat lunak independen, prinsip privasi, dan kontak
+              dukungan.
+            </p>
+          </div>
+          <a href="https://atmaanantara.my.id/willbesky/" class="card-link">
+            Buka Will Be Sky →
+          </a>
+        </div>
+
         <div class="card">
           <div>
             <h3>Prayer Reminder by Atma</h3>
             <p>
               Pengingat waktu salat lokal, pencatatan qadha dan Ramadan, sinkronisasi
-              kalender KHGT, pilihan tema gelap/terang, serta dukungan Bahasa Indonesia
-              dan Inggris.
+              kalender KHGT, serta tema gelap/terang.
             </p>
           </div>
           <a href="https://atmaanantara.my.id/prayer_reminder/" class="card-link">
-            Kunjungi halaman aplikasi →
+            Kunjungi halaman →
           </a>
         </div>
 
@@ -361,38 +324,12 @@
             <h3>Medication Reminder by Atma</h3>
             <p>
               Pengingat jadwal minum obat lokal, pelacakan stok dan riwayat konsumsi,
-              pilihan tema gelap/terang, serta antarmuka yang ringkas dan mudah dipakai.
+              dengan antarmuka yang ringkas.
             </p>
           </div>
           <a href="https://atmaanantara.my.id/medication_reminder/" class="card-link">
-            Kunjungi halaman aplikasi →
+            Kunjungi halaman →
           </a>
-        </div>
-      </div>
-    </section>
-
-    <section id="principles">
-      <h2 class="section-title">Prinsip Pengembangan</h2>
-      <div class="principles">
-        <div class="principle">
-          <h4>Tanpa Iklan & Langganan</h4>
-          <p>Semua fitur utama dapat digunakan langsung tanpa paywall atau gangguan iklan.</p>
-        </div>
-        <div class="principle">
-          <h4>Data Tetap di Tangan Anda</h4>
-          <p>
-            Penyimpanan utama berjalan secara lokal di perangkat. Pencadangan hanya dikirim
-            ke Google Drive pribadi Anda jika diaktifkan.
-          </p>
-        </div>
-        <div class="principle">
-          <h4>Dukungan Langsung</h4>
-          <p>
-            Punya pertanyaan, laporan kendala, atau saran fitur? Kirim email ke
-            <a href="mailto:support@atmaanantara.my.id" style="text-decoration: underline;">
-              support@atmaanantara.my.id
-            </a>.
-          </p>
         </div>
       </div>
     </section>
@@ -400,9 +337,9 @@
 
   <footer>
     <div class="footer-container">
-      <span>© 2026 Will Be Sky Project by Atma Anantara.</span>
+      <span>© 2026 Atma Anantara.</span>
       <div class="footer-links">
-        <a href="privacy.html">Kebijakan Privasi</a>
+        <a href="https://github.com/angkaskyyy" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:support@atmaanantara.my.id">support@atmaanantara.my.id</a>
       </div>
     </div>
