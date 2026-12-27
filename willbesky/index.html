@@ -152,7 +152,12 @@
       font-size: 0.9rem;
       font-weight: 500;
       border-radius: 6px;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.84rem;
     }
 
     .btn-primary {
@@ -172,6 +177,17 @@
 
     .btn-secondary:hover {
       border-color: #cbd5e1;
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--text-muted);
+      border: 1px solid transparent;
+    }
+
+    .btn-ghost:hover {
+      color: var(--text);
+      background-color: #f3f4f6;
     }
 
     /* Section */
@@ -198,7 +214,7 @@
     /* Cards Grid */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 20px;
     }
 
@@ -236,19 +252,16 @@
     .card p {
       font-size: 0.9rem;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
-    .card-link {
-      font-size: 0.875rem;
-      font-weight: 500;
-      color: var(--text);
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    .card-link:hover {
-      color: var(--text-muted);
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
     }
 
     /* Principles List */
@@ -368,9 +381,28 @@
               dan Inggris.
             </p>
           </div>
-          <a href="https://atmaanantara.my.id/prayer_reminder/" class="card-link">
-            Kunjungi halaman aplikasi →
-          </a>
+          <div class="card-actions">
+            <a
+              href="https://github.com/angkaskyyy/prayer_reminder/releases/latest"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-primary"
+            >
+              Download
+            </a>
+            <a
+              href="https://atmaanantara.my.id/prayer_reminder/"
+              class="btn btn-sm btn-secondary"
+            >
+              Detail
+            </a>
+            <a
+              href="https://atmaanantara.my.id/prayer_reminder/privacy.html"
+              class="btn btn-sm btn-ghost"
+            >
+              Privacy Policy
+            </a>
+          </div>
         </div>
 
         <div class="card">
@@ -384,9 +416,28 @@
               pilihan tema gelap/terang, serta antarmuka yang ringkas dan mudah dipakai.
             </p>
           </div>
-          <a href="https://atmaanantara.my.id/medication_reminder/" class="card-link">
-            Kunjungi halaman aplikasi →
-          </a>
+          <div class="card-actions">
+            <a
+              href="https://github.com/angkaskyyy/medication_reminder/releases/latest"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-primary"
+            >
+              Download
+            </a>
+            <a
+              href="https://atmaanantara.my.id/medication_reminder/"
+              class="btn btn-sm btn-secondary"
+            >
+              Detail
+            </a>
+            <a
+              href="https://atmaanantara.my.id/medication_reminder/privacy.html"
+              class="btn btn-sm btn-ghost"
+            >
+              Privacy Policy
+            </a>
+          </div>
         </div>
       </div>
     </section>
